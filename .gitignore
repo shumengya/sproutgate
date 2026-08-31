@@ -1,0 +1,32 @@
+debug-logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Frontend (Vite/React)
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# Backend (Go)
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Env
+.env
+.env.*
+.env.local
+.env.*.local
+
+# Local runtime data (contains secrets/user data)
+sproutgate-backend/data/

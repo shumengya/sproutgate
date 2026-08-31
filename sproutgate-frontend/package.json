@@ -1,0 +1,23 @@
+﻿{
+  "name": "sproutgate-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "build:prod": "vite build --mode production",
+    "build:intranet": "vite build --mode intranet",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "jsqr": "^1.4.0",
+    "marked": "^12.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  }
+}

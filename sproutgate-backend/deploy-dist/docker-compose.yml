@@ -1,0 +1,26 @@
+﻿# 由 build-backend 复制到 dist/。
+# 用法: docker compose up -d --build
+# 可选 .env: DB_HOST DB_PORT DB_USER DB_PASSWORD DB_NAME AUTH_API_PORT
+# 生产建议: PUBLIC_API_BASE PUBLIC_WEB_BASE
+
+services:
+  sproutgate-auth:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sproutgate-backend
+    restart: unless-stopped
+    environment:
+      PORT: "8080"
+      DATA_DIR: /data
+      DB_HOST: ${DB_HOST}
+      DB_PORT: ${DB_PORT:-3306}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: ${DB_NAME:-sproutgate}
+      PUBLIC_API_BASE: ${PUBLIC_API_BASE:-}
+      PUBLIC_WEB_BASE: ${PUBLIC_WEB_BASE:-}
+    volumes:
+      - ./data:/data
+    ports:
+      - "${AUTH_API_PORT:-28080}:8080"

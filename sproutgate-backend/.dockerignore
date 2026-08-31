@@ -1,0 +1,10 @@
+﻿.git
+.gitignore
+.idea
+.vscode
+
+data
+node_modules
+# 勿忽略 dist/：默认 Dockerfile 从 dist/sproutgate-backend 复制（先 build-linux-amd64.bat）
+
+*.log
